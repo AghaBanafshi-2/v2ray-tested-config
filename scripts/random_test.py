@@ -7,12 +7,13 @@ SAMPLE_SIZE = 30
 
 def main():
     candidates = fetch_candidates()
-    sample = random.sample(candidates, min(SAMPLE_SIZE, len(candidates)))
-    valid = [item for item in sample if is_well_formed_config(item)]
-    write_output("config30.txt", valid)
+    valid = [item for item in candidates if is_well_formed_config(item)]
+    sample = random.sample(valid, min(SAMPLE_SIZE, len(valid)))
+    write_output("config30.txt", sample)
     print(
-        f"Randomly selected {len(sample)} candidates; "
-        f"{len(valid)} passed structural validation."
+        f"Collected {len(candidates)} unique candidates; "
+        f"{len(valid)} passed structural validation; "
+        f"selected {len(sample)}."
     )
 
 

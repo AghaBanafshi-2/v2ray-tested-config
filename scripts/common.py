@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 import requests
 
 ALLOWED_SCHEMES = {"vmess", "vless", "trojan", "ss", "socks", "socks5"}
-MAX_SOURCE_BYTES = 2 * 1024 * 1024
+MAX_SOURCE_BYTES = 5 * 1024 * 1024
 TIMEOUT_SECONDS = 15
 
 
@@ -75,7 +75,10 @@ def is_well_formed_config(value):
         return False
     if "://" not in value:
         return False
-    parsed = urlsplit(value)
+    try:
+        parsed = urlsplit(value)
+    except ValueError:
+        return False
     scheme = parsed.scheme.lower()
     if scheme not in ALLOWED_SCHEMES:
         return False
