@@ -1,6 +1,8 @@
 name: Update config.txt (every 7 hours)
 
 on:
+  workflow_dispatch:
+    
   schedule:
     - cron: "0 */7 * * *"
 
