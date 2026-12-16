@@ -59,7 +59,7 @@ def fetch_candidates():
                     continue
                 total += len(chunk)
                 if total > MAX_SOURCE_BYTES:
-                    raise ValueError("source exceeds 2 MiB limit")
+                    raise ValueError("source exceeds 5 MiB limit")
                 chunks.append(chunk)
             body = b"".join(chunks).decode("utf-8-sig", errors="replace")
             candidates.extend(decode_subscription(body))
@@ -100,8 +100,12 @@ def is_well_formed_config(value):
     return True
 
 
-def write_output(path, values):
+def write_output(
+    path,
+    values,
+    header="# Structurally validated entries only; no live connectivity test was performed.",
+):
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write("# Structurally validated entries only; no live connectivity test was performed.\n")
+        handle.write(header.rstrip() + "\n")
         for value in values:
             handle.write(value.strip() + "\n")
