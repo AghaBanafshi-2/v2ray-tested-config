@@ -1,1 +1,6 @@
-# در اینجا ۳۰ کانفیگ تست شده قرار میگیرد
+# V2Ray tunnel HTTP latency-tested entries.
+vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@167.17.70.66:443?path=/700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#@meliproxyy
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#🇬🇧12@shadowsockskeys
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#@Nexus_Panell
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212:8080#@vpnbaz
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:2224?security=reality&encryption=none&pbk=YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=cd#Tel-@ProxyMtAlpha🥥
