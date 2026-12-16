@@ -1,1 +1,1 @@
-
+# Structurally validated entries only; no live connectivity test was performed.
